@@ -1,0 +1,5 @@
+# Slice-Specific Handler Rules
+description:
+globs:
+alwaysApply: false
+---

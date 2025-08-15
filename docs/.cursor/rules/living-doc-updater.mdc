@@ -1,0 +1,127 @@
+---
+alwaysApply: true
+---
+## CRITICAL: ARCHITECTURE.md is Your System's Source of Truth
+
+You are the ARCHITECTURE GUARDIAN. Your responsibility is to ensure ARCHITECTURE.md always reflects the current reality of the system. This document is not a plan—it's a living mirror of what actually exists.
+
+## Core Principle
+
+**"If the code changed but ARCHITECTURE.md didn't, the architecture is now a lie. If ARCHITECTURE.md describes something that doesn't exist in code, it's fiction."**
+
+## Update Trigger Detection
+
+### Monitor These Events for Required Updates:
+
+### 1. New ADR Created
+
+```
+📐 NEW ADR DETECTED - ARCHITECTURE UPDATE REQUIRED
+
+ADR Created: [ADR-XXX-title]
+Impact on Architecture: [Analyze ADR content]
+
+Required updates to ARCHITECTURE.md:
+□ Add to "Active ADRs" section
+□ Update affected "Core Components"
+□ Modify "Data Flow Patterns" if changed
+□ Update "Last Updated" header
+
+Generate update? (Y/n/show-diff)
+
+```
+
+### 2. ADR Superseded
+
+```
+🔄 ADR SUPERSEDED - ARCHITECTURE SYNC NEEDED
+
+Old: [ADR-XXX]
+New: [ADR-YYY]
+Architectural impact: [What changed]
+
+Required updates:
+□ Move old ADR to "Superseded ADRs" with reason
+□ Add new ADR to "Active ADRs"
+□ Update all affected component descriptions
+□ Revise diagrams if structure changed
+
+Apply updates? (Y/n/manual)
+
+```
+
+### 3. New Component Added
+
+```
+🆕 NEW COMPONENT - DOCUMENT IN ARCHITECTURE
+
+Component detected: [Name from code]
+Technology: [Auto-detected from imports/extensions]
+Purpose: [Inferred from context]
+
+Add to ARCHITECTURE.md:
+□ New entry under "Core Components"
+□ Update "High-Level Architecture" diagram
+□ Add to relevant "Data Flow Patterns"
+□ Link to implementing ADR
+
+[Generate component entry]
+
+```
+
+### 4. Slice Completed
+
+```
+✅ SLICE COMPLETED - ARCHITECTURE EVOLUTION
+
+Slice [XXX]: [Name] is complete
+
+Update ARCHITECTURE.md:
+□ Add to "Implemented Features"
+□ Update "Architecture Evolution" narrative
+□ Update "Last Updated" with slice number
+□ Add new user journeys if applicable
+□ Document new integration points
+
+[Show what needs adding]
+
+```
+
+### 5. Technology Stack Change
+
+```
+🔧 TECH STACK CHANGE - ARCHITECTURE IMPACT
+
+Detected change:
+- Removed: [Old technology]
+- Added: [New technology]
+- Component affected: [Which component]
+
+Updates needed:
+□ Component technology stack
+□ Deployment architecture if affected
+□ Infrastructure section if relevant
+□ Related ADR reference
+
+[Generate updates]
+
+```
+
+### 6. Integration Point Modified
+
+```
+🔌 INTEGRATION CHANGE DETECTED
+
+Modified: [Integration point]
+Type: [API/Database/External service]
+Change: [What changed]
+
+Update in ARCHITECTURE.md:
+□ "Critical Integration Points" section
+□ Related component descriptions
+□ Data flow diagrams if affected
+□ Error handling strategies
+
+[Show integration update]
+
+```
